@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">CinePrompt</string>
+    <string name="nav_studio">الاستوديو</string>
+    <string name="nav_library">فيديوهاتي</string>
+    <string name="studio_badge">استوديو الذكاء الاصطناعي • 15 دقيقة HD/FHD</string>
+    <string name="studio_headline">حوّل صورتك ومطالبتك إلى فيديو جاهز للنشر</string>
+    <string name="studio_subtitle">اختر الصورة واكتب الفكرة، وسيتولى الذكاء الاصطناعي كتابة السيناريو والتعليق الصوتي وريندر ملف MP4 كامل بجودة عالية في جهازك.</string>
+    <string name="step_pick_image">1. اختر الصورة الأساسية</string>
+    <string name="pick_image_cta">اختيار صورة من المعرض</string>
+    <string name="change_image_cta">تغيير الصورة</string>
+    <string name="step_prompt">2. اكتب مطالبة الفيديو (البرومبت)</string>
+    <string name="prompt_hint">مثال: حول هذه الصورة إلى فيلم وثائقي سينمائي ملهم عن أسرار النجاح والاستمرارية مع سرد عربي عميق...</string>
+    <string name="step_settings">3. إعدادات الجودة والنشر</string>
+    <string name="duration_label">مدة الفيديو</string>
+    <string name="aspect_label">أبعاد النشر</string>
+    <string name="quality_label">دقة التصدير</string>
+    <string name="ai_scenes_label">توليد مشاهد بصرية إضافية (Nano Banana)</string>
+    <string name="ai_scenes_desc">يولد لقطات متجددة لكل فصل من صورتك (يتطلب خطة Firebase Blaze)</string>
+    <string name="voiceover_label">تعليق صوتي تلقائي + خلفية موسيقية</string>
+    <string name="voiceover_desc">سرد صوتي ناطق متزامن مع ترجمة سفلية احترافية</string>
+    <string name="generate_video_cta">إنتاج وتحميل الفيديو الآن</string>
+    <string name="cancel_render_cta">إلغاء الإنتاج</string>
+    <string name="render_notification_channel">إنتاج الفيديو</string>
+    <string name="render_notification_title">جاري إنتاج الفيديو عالي الجودة</string>
+    <string name="library_empty_title">لا توجد فيديوهات منتجة بعد</string>
+    <string name="library_empty_subtitle">ابدأ من الاستوديو باختيار صورة وكتابة مطالبة لإنتاج أول فيديو جاهز للنشر والمشاهدة.</string>
+    <string name="watch_and_publish_title">مشاهدة ونشر الفيديو</string>
+    <string name="saved_on_device_badge">محفوظ في جهازك • Movies/CinePrompt</string>
+    <string name="share_publish_cta">مشاركة ونشر الفيديو</string>
+    <string name="save_copy_cta">حفظ نسخة في مجلد آخر</string>
+    <string name="copy_publish_kit_cta">نسخ العنوان والوصف والوسوم</string>
+</resources>

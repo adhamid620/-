@@ -1,0 +1,6 @@
+{
+  "name": "CinePrompt",
+  "description": "تطبيق لتحويل الصورة والمطالبة إلى فيديو عالي الجودة لمدة 15 دقيقة جاهز للتحميل والمشاهدة والنشر.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
